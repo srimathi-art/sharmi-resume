@@ -1,0 +1,784 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sharmika S - Resume</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #e9e9e9;
+            color: #222;
+            line-height: 1.4;
+        }
+
+        .resume {
+            width: 210mm;
+            min-height: 297mm;
+            margin: 20px auto;
+            background: white;
+            padding: 15mm 17mm;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.15);
+        }
+
+        /* HEADER */
+
+        .header {
+            text-align: center;
+            margin-bottom: 15px;
+        }
+
+        .name {
+            font-size: 28px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            margin-bottom: 7px;
+        }
+
+        .contact {
+            font-size: 12px;
+            color: #444;
+            line-height: 1.8;
+        }
+
+        .contact a {
+            color: #333;
+            text-decoration: none;
+        }
+
+        .contact a:hover {
+            text-decoration: underline;
+        }
+
+        /* SECTIONS */
+
+        .section {
+            margin-top: 14px;
+        }
+
+        .section-title {
+            font-size: 14px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border-bottom: 1.5px solid #222;
+            padding-bottom: 3px;
+            margin-bottom: 8px;
+        }
+
+        /* SUMMARY */
+
+        .summary {
+            font-size: 11.5px;
+            text-align: justify;
+        }
+
+        /* EDUCATION */
+
+        .education-item {
+            margin-bottom: 8px;
+        }
+
+        .education-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+        }
+
+        .education-title {
+            font-size: 12px;
+            font-weight: 700;
+        }
+
+        .education-date {
+            font-size: 11px;
+            white-space: nowrap;
+        }
+
+        .education-details {
+            font-size: 11px;
+            margin-top: 2px;
+        }
+
+        /* SKILLS */
+
+        .skills-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 11px;
+        }
+
+        .skills-table td {
+            padding: 2px 4px;
+            vertical-align: top;
+        }
+
+        .skills-table td:first-child {
+            width: 145px;
+            font-weight: 700;
+        }
+
+        /* CERTIFICATIONS */
+
+        .certifications {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3px 20px;
+            font-size: 11px;
+        }
+
+        .certification {
+            padding-left: 12px;
+            position: relative;
+        }
+
+        .certification::before {
+            content: "•";
+            position: absolute;
+            left: 0;
+        }
+
+        /* PROJECTS */
+
+        .project {
+            margin-bottom: 10px;
+        }
+
+        .project-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 10px;
+        }
+
+        .project-name {
+            font-size: 12px;
+            font-weight: 700;
+        }
+
+        .project-tech {
+            font-size: 10.5px;
+            font-style: italic;
+            color: #444;
+            text-align: right;
+        }
+
+        .project ul {
+            margin-top: 3px;
+            padding-left: 18px;
+        }
+
+        .project li {
+            font-size: 10.8px;
+            margin-bottom: 2px;
+        }
+
+        /* ACHIEVEMENTS */
+
+        .achievements {
+            padding-left: 18px;
+        }
+
+        .achievements li {
+            font-size: 11px;
+            margin-bottom: 3px;
+        }
+
+        /* LANGUAGES */
+
+        .languages {
+            display: flex;
+            gap: 30px;
+            font-size: 11px;
+        }
+
+        /* BUTTONS */
+
+        .buttons {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            display: flex;
+            gap: 8px;
+            z-index: 100;
+        }
+
+        .buttons button {
+            border: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            background: #222;
+            color: white;
+            cursor: pointer;
+            font-size: 13px;
+        }
+
+        .buttons button:hover {
+            background: #444;
+        }
+
+        /* PRINT */
+
+        @media print {
+
+            body {
+                background: white;
+            }
+
+            .resume {
+                width: 210mm;
+                min-height: 297mm;
+                margin: 0;
+                padding: 15mm 17mm;
+                box-shadow: none;
+            }
+
+            .buttons {
+                display: none;
+            }
+
+            @page {
+                size: A4;
+                margin: 0;
+            }
+        }
+
+        /* MOBILE */
+
+        @media screen and (max-width: 800px) {
+
+            body {
+                background: white;
+            }
+
+            .resume {
+                width: 100%;
+                min-height: auto;
+                margin: 0;
+                padding: 25px;
+                box-shadow: none;
+            }
+
+            .buttons {
+                position: static;
+                justify-content: center;
+                margin: 15px;
+            }
+
+            .education-header,
+            .project-header {
+                flex-direction: column;
+            }
+
+            .project-tech {
+                text-align: left;
+            }
+
+            .certifications {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- BUTTONS -->
+    <div class="buttons">
+        <button onclick="window.print()">Download / Print PDF</button>
+    </div>
+
+
+    <!-- RESUME -->
+    <div class="resume">
+
+        <!-- HEADER -->
+        <header class="header">
+
+            <div class="name">
+                SHARMIKA S
+            </div>
+
+            <div class="contact">
+
+                <a href="mailto:sharmikasenthilkumar16@gmail.com">
+                    sharmikasenthilkumar16@gmail.com
+                </a>
+
+                &nbsp; | &nbsp;
+
+                +91 9384117302
+
+                &nbsp; | &nbsp;
+
+                <a href="https://linkedin.com/in/sharmika-senthilkumar"
+                   target="_blank">
+                    linkedin.com/in/sharmika-senthilkumar
+                </a>
+
+                <br>
+
+                <a href="https://github.com/sharmikasenthilkumar16"
+                   target="_blank">
+                    github.com/sharmikasenthilkumar16
+                </a>
+
+                &nbsp; | &nbsp;
+
+                <a href="https://leetcode.com/u/Sharmikas/"
+                   target="_blank">
+                    leetcode.com/u/Sharmikas/
+                </a>
+
+            </div>
+
+        </header>
+
+
+        <!-- SUMMARY -->
+        <section class="section">
+
+            <h2 class="section-title">
+                Summary
+            </h2>
+
+            <p class="summary">
+                Results-driven Information Technology student with hands-on
+                experience in Python, Java, machine learning, data analysis,
+                and full-stack web development. Skilled in developing practical
+                applications, analyzing datasets, and implementing
+                technology-driven solutions. Demonstrated problem-solving
+                ability through 100+ LeetCode problems and multiple academic
+                projects. Eager to apply technical expertise, learn emerging
+                technologies, and contribute effectively to a dynamic software
+                development environment.
+            </p>
+
+        </section>
+
+
+        <!-- EDUCATION -->
+        <section class="section">
+
+            <h2 class="section-title">
+                Education
+            </h2>
+
+            <div class="education-item">
+
+                <div class="education-header">
+
+                    <div class="education-title">
+                        B.Tech – Information Technology
+                    </div>
+
+                    <div class="education-date">
+                        2023 – Present
+                    </div>
+
+                </div>
+
+                <div class="education-details">
+                    Dhirajlal Gandhi College of Technology
+                    <strong>CGPA: 7.80/10</strong>
+                </div>
+
+            </div>
+
+
+            <div class="education-item">
+
+                <div class="education-header">
+
+                    <div class="education-title">
+                        Higher Secondary Certificate (HSC)
+                    </div>
+
+                    <div class="education-date">
+                        2022 – 2023
+                    </div>
+
+                </div>
+
+                <div class="education-details">
+                    Jay Matriculation Higher Secondary School
+                    <strong>65%</strong>
+                </div>
+
+            </div>
+
+
+            <div class="education-item">
+
+                <div class="education-header">
+
+                    <div class="education-title">
+                        Secondary School Leaving Certificate (SSLC)
+                    </div>
+
+                    <div class="education-date">
+                        2020 – 2021
+                    </div>
+
+                </div>
+
+                <div class="education-details">
+                    Jay Matriculation Higher Secondary School
+                    <strong>75%</strong>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- TECHNICAL SKILLS -->
+        <section class="section">
+
+            <h2 class="section-title">
+                Technical Skills
+            </h2>
+
+            <table class="skills-table">
+
+                <tr>
+                    <td>Programming</td>
+                    <td>Python, Java, C, C++</td>
+                </tr>
+
+                <tr>
+                    <td>Web Technologies</td>
+                    <td>HTML, CSS, JavaScript, React, Angular</td>
+                </tr>
+
+                <tr>
+                    <td>Backend</td>
+                    <td>Node.js, Express.js, Django, Flask</td>
+                </tr>
+
+                <tr>
+                    <td>Databases</td>
+                    <td>MySQL, PostgreSQL, SQLite, MongoDB, Firebase</td>
+                </tr>
+
+                <tr>
+                    <td>Data Science / ML</td>
+                    <td>
+                        Pandas, NumPy, Matplotlib, Scikit-learn, TensorFlow
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>DevOps / Cloud</td>
+                    <td>
+                        AWS, Azure, Google Cloud, Docker, Kubernetes,
+                        Jenkins, Maven, Gradle
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Version Control</td>
+                    <td>
+                        Git, GitHub, GitHub Actions, Terraform
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Core Areas</td>
+                    <td>
+                        Data Structures and Algorithms, Machine Learning,
+                        Data Analysis, Web Development
+                    </td>
+                </tr>
+
+            </table>
+
+        </section>
+
+
+        <!-- CERTIFICATIONS -->
+        <section class="section">
+
+            <h2 class="section-title">
+                Certifications
+            </h2>
+
+            <div class="certifications">
+
+                <div class="certification">
+                    Programming in C++ – Great Learning
+                </div>
+
+                <div class="certification">
+                    DevOps – Udemy
+                </div>
+
+                <div class="certification">
+                    Data Analytics and Visualization – Crio.do
+                </div>
+
+                <div class="certification">
+                    Agile Project Management – HP LIFE
+                </div>
+
+                <div class="certification">
+                    Java Programming – Crio.do
+                </div>
+
+                <div class="certification">
+                    Data Analysis and Visualization using Excel – Crio.do
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROJECTS -->
+        <section class="section">
+
+            <h2 class="section-title">
+                Projects
+            </h2>
+
+
+            <!-- PROJECT 1 -->
+            <div class="project">
+
+                <div class="project-header">
+
+                    <div class="project-name">
+                        Symptom-Based Disease Prediction
+                    </div>
+
+                    <div class="project-tech">
+                        Machine Learning | Python, Scikit-learn, Pandas, NumPy
+                    </div>
+
+                </div>
+
+                <ul>
+
+                    <li>
+                        Developed a machine learning system to predict possible
+                        diseases based on user-provided symptoms.
+                    </li>
+
+                    <li>
+                        Performed data preprocessing, feature selection,
+                        model training, and evaluation using Decision Tree
+                        and Random Forest.
+                    </li>
+
+                    <li>
+                        Achieved 85–95% prediction accuracy depending on the
+                        dataset using an 80:20 train-test split.
+                    </li>
+
+                    <li>
+                        Applied feature engineering and model evaluation
+                        techniques to improve prediction reliability and
+                        interpretability.
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <!-- PROJECT 2 -->
+            <div class="project">
+
+                <div class="project-header">
+
+                    <div class="project-name">
+                        Study Scheduler App
+                    </div>
+
+                    <div class="project-tech">
+                        Flutter | Dart, SQLite
+                    </div>
+
+                </div>
+
+                <ul>
+
+                    <li>
+                        Developed a cross-platform application for managing
+                        student study schedules, tasks, and academic activities.
+                    </li>
+
+                    <li>
+                        Implemented task creation, reminders, progress
+                        tracking, and calendar-based scheduling.
+                    </li>
+
+                    <li>
+                        Presented the application at a National Level Symposium.
+                    </li>
+
+                    <li>
+                        Designed a structured SQLite database for efficient
+                        storage and retrieval of schedules and task information.
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <!-- PROJECT 3 -->
+            <div class="project">
+
+                <div class="project-header">
+
+                    <div class="project-name">
+                        Municipal Corporation Birth Analysis Website
+                    </div>
+
+                    <div class="project-tech">
+                        Java, MySQL, HTML, CSS, JavaScript
+                    </div>
+
+                </div>
+
+                <ul>
+
+                    <li>
+                        Developed a web application for managing, analyzing,
+                        and visualizing municipal birth records.
+                    </li>
+
+                    <li>
+                        Implemented data entry, search, filtering, and
+                        analytical features to generate meaningful insights.
+                    </li>
+
+                    <li>
+                        Integrated Java with MySQL for reliable database
+                        connectivity and structured record management.
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <!-- PROJECT 4 -->
+            <div class="project">
+
+                <div class="project-header">
+
+                    <div class="project-name">
+                        Digital Twin Technology in Handloom Weaving
+                    </div>
+
+                    <div class="project-tech">
+                        Technical Paper Presentation
+                    </div>
+
+                </div>
+
+                <ul>
+
+                    <li>
+                        Presented the application of Digital Twin technology
+                        for process monitoring, simulation, and optimization
+                        in handloom weaving.
+                    </li>
+
+                    <li>
+                        Explained how real-time digital models can improve
+                        process visibility, predictive maintenance, and
+                        operational efficiency.
+                    </li>
+
+                    <li>
+                        Won 2nd Prize and received a ₹1,000 cash prize at
+                        AVS Engineering College.
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </section>
+
+
+        <!-- ACHIEVEMENTS -->
+        <section class="section">
+
+            <h2 class="section-title">
+                Achievements
+            </h2>
+
+            <ul class="achievements">
+
+                <li>
+                    2nd Prize Winner – Technical Paper Presentation on
+                    Digital Twin Technology in Handloom Weaving.
+                </li>
+
+                <li>
+                    Solved 100+ LeetCode problems, demonstrating consistent
+                    Data Structures and Algorithms practice.
+                </li>
+
+                <li>
+                    Participated in Dr. Kalam Awards 2025.
+                </li>
+
+            </ul>
+
+        </section>
+
+
+        <!-- LANGUAGES -->
+        <section class="section">
+
+            <h2 class="section-title">
+                Languages
+            </h2>
+
+            <div class="languages">
+
+                <span>
+                    <strong>English</strong> – Fluent
+                </span>
+
+                <span>
+                    <strong>Tamil</strong> – Native
+                </span>
+
+                <span>
+                    <strong>Hindi</strong> – Basic
+                </span>
+
+            </div>
+
+        </section>
+
+    </div>
+
+
+    <script>
+
+        /*
+         * The browser's Print dialog allows you to:
+         * 1. Select "Save as PDF"
+         * 2. Choose A4 paper
+         * 3. Save the resume as a PDF
+         */
+
+    </script>
+
+</body>
+</html>
