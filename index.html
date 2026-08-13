@@ -6,298 +6,21 @@
 
     <title>Sharmika S - Resume</title>
 
-    <style>
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-
-        body {
-            font-family: Arial, Helvetica, sans-serif;
-            background: #e9e9e9;
-            color: #222;
-            line-height: 1.4;
-        }
-
-        .resume {
-            width: 210mm;
-            min-height: 297mm;
-            margin: 20px auto;
-            background: white;
-            padding: 15mm 17mm;
-            box-shadow: 0 0 10px rgba(0, 0, 0, 0.15);
-        }
-
-        /* HEADER */
-
-        .header {
-            text-align: center;
-            margin-bottom: 15px;
-        }
-
-        .name {
-            font-size: 28px;
-            font-weight: 700;
-            letter-spacing: 1px;
-            margin-bottom: 7px;
-        }
-
-        .contact {
-            font-size: 12px;
-            color: #444;
-            line-height: 1.8;
-        }
-
-        .contact a {
-            color: #333;
-            text-decoration: none;
-        }
-
-        .contact a:hover {
-            text-decoration: underline;
-        }
-
-        /* SECTIONS */
-
-        .section {
-            margin-top: 14px;
-        }
-
-        .section-title {
-            font-size: 14px;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            border-bottom: 1.5px solid #222;
-            padding-bottom: 3px;
-            margin-bottom: 8px;
-        }
-
-        /* SUMMARY */
-
-        .summary {
-            font-size: 11.5px;
-            text-align: justify;
-        }
-
-        /* EDUCATION */
-
-        .education-item {
-            margin-bottom: 8px;
-        }
-
-        .education-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: flex-start;
-        }
-
-        .education-title {
-            font-size: 12px;
-            font-weight: 700;
-        }
-
-        .education-date {
-            font-size: 11px;
-            white-space: nowrap;
-        }
-
-        .education-details {
-            font-size: 11px;
-            margin-top: 2px;
-        }
-
-        /* SKILLS */
-
-        .skills-table {
-            width: 100%;
-            border-collapse: collapse;
-            font-size: 11px;
-        }
-
-        .skills-table td {
-            padding: 2px 4px;
-            vertical-align: top;
-        }
-
-        .skills-table td:first-child {
-            width: 145px;
-            font-weight: 700;
-        }
-
-        /* CERTIFICATIONS */
-
-        .certifications {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 3px 20px;
-            font-size: 11px;
-        }
-
-        .certification {
-            padding-left: 12px;
-            position: relative;
-        }
-
-        .certification::before {
-            content: "•";
-            position: absolute;
-            left: 0;
-        }
-
-        /* PROJECTS */
-
-        .project {
-            margin-bottom: 10px;
-        }
-
-        .project-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: baseline;
-            gap: 10px;
-        }
-
-        .project-name {
-            font-size: 12px;
-            font-weight: 700;
-        }
-
-        .project-tech {
-            font-size: 10.5px;
-            font-style: italic;
-            color: #444;
-            text-align: right;
-        }
-
-        .project ul {
-            margin-top: 3px;
-            padding-left: 18px;
-        }
-
-        .project li {
-            font-size: 10.8px;
-            margin-bottom: 2px;
-        }
-
-        /* ACHIEVEMENTS */
-
-        .achievements {
-            padding-left: 18px;
-        }
-
-        .achievements li {
-            font-size: 11px;
-            margin-bottom: 3px;
-        }
-
-        /* LANGUAGES */
-
-        .languages {
-            display: flex;
-            gap: 30px;
-            font-size: 11px;
-        }
-
-        /* BUTTONS */
-
-        .buttons {
-            position: fixed;
-            top: 20px;
-            right: 20px;
-            display: flex;
-            gap: 8px;
-            z-index: 100;
-        }
-
-        .buttons button {
-            border: none;
-            padding: 10px 15px;
-            border-radius: 5px;
-            background: #222;
-            color: white;
-            cursor: pointer;
-            font-size: 13px;
-        }
-
-        .buttons button:hover {
-            background: #444;
-        }
-
-        /* PRINT */
-
-        @media print {
-
-            body {
-                background: white;
-            }
-
-            .resume {
-                width: 210mm;
-                min-height: 297mm;
-                margin: 0;
-                padding: 15mm 17mm;
-                box-shadow: none;
-            }
-
-            .buttons {
-                display: none;
-            }
-
-            @page {
-                size: A4;
-                margin: 0;
-            }
-        }
-
-        /* MOBILE */
-
-        @media screen and (max-width: 800px) {
-
-            body {
-                background: white;
-            }
-
-            .resume {
-                width: 100%;
-                min-height: auto;
-                margin: 0;
-                padding: 25px;
-                box-shadow: none;
-            }
-
-            .buttons {
-                position: static;
-                justify-content: center;
-                margin: 15px;
-            }
-
-            .education-header,
-            .project-header {
-                flex-direction: column;
-            }
-
-            .project-tech {
-                text-align: left;
-            }
-
-            .certifications {
-                grid-template-columns: 1fr;
-            }
-        }
-    </style>
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- BUTTONS -->
+    <!-- Print Button -->
     <div class="buttons">
-        <button onclick="window.print()">Download / Print PDF</button>
+        <button onclick="window.print()">
+            Download / Print PDF
+        </button>
     </div>
 
 
-    <!-- RESUME -->
+    <!-- Resume -->
     <div class="resume">
 
         <!-- HEADER -->
@@ -313,11 +36,11 @@
                     sharmikasenthilkumar16@gmail.com
                 </a>
 
-                &nbsp; | &nbsp;
+                <span>|</span>
 
                 +91 9384117302
 
-                &nbsp; | &nbsp;
+                <span>|</span>
 
                 <a href="https://linkedin.com/in/sharmika-senthilkumar"
                    target="_blank">
@@ -331,7 +54,7 @@
                     github.com/sharmikasenthilkumar16
                 </a>
 
-                &nbsp; | &nbsp;
+                <span>|</span>
 
                 <a href="https://leetcode.com/u/Sharmikas/"
                    target="_blank">
@@ -354,12 +77,11 @@
                 Results-driven Information Technology student with hands-on
                 experience in Python, Java, machine learning, data analysis,
                 and full-stack web development. Skilled in developing practical
-                applications, analyzing datasets, and implementing
-                technology-driven solutions. Demonstrated problem-solving
-                ability through 100+ LeetCode problems and multiple academic
-                projects. Eager to apply technical expertise, learn emerging
-                technologies, and contribute effectively to a dynamic software
-                development environment.
+                applications, analyzing datasets, and implementing technology-driven
+                solutions. Demonstrated problem-solving ability through 100+
+                LeetCode problems and multiple academic projects. Eager to apply
+                technical expertise, learn emerging technologies, and contribute
+                effectively to a dynamic software development environment.
             </p>
 
         </section>
@@ -372,70 +94,76 @@
                 Education
             </h2>
 
-            <div class="education-item">
+            <table class="education-table">
 
-                <div class="education-header">
+                <thead>
+                    <tr>
+                        <th>Qualification</th>
+                        <th>Institution</th>
+                        <th>Year</th>
+                        <th>Score</th>
+                    </tr>
+                </thead>
 
-                    <div class="education-title">
-                        B.Tech – Information Technology
-                    </div>
+                <tbody>
 
-                    <div class="education-date">
-                        2023 – Present
-                    </div>
+                    <tr>
+                        <td class="course">
+                            B.Tech – Information Technology
+                        </td>
 
-                </div>
+                        <td>
+                            Dhirajlal Gandhi College of Technology
+                        </td>
 
-                <div class="education-details">
-                    Dhirajlal Gandhi College of Technology
-                    <strong>CGPA: 7.80/10</strong>
-                </div>
+                        <td>
+                            2023 – Present
+                        </td>
 
-            </div>
+                        <td>
+                            CGPA: 7.80/10
+                        </td>
+                    </tr>
 
+                    <tr>
+                        <td class="course">
+                            Higher Secondary Certificate (HSC)
+                        </td>
 
-            <div class="education-item">
+                        <td>
+                            Jay Matriculation Higher Secondary School
+                        </td>
 
-                <div class="education-header">
+                        <td>
+                            2022 – 2023
+                        </td>
 
-                    <div class="education-title">
-                        Higher Secondary Certificate (HSC)
-                    </div>
+                        <td>
+                            65%
+                        </td>
+                    </tr>
 
-                    <div class="education-date">
-                        2022 – 2023
-                    </div>
+                    <tr>
+                        <td class="course">
+                            Secondary School Leaving Certificate (SSLC)
+                        </td>
 
-                </div>
+                        <td>
+                            Jay Matriculation Higher Secondary School
+                        </td>
 
-                <div class="education-details">
-                    Jay Matriculation Higher Secondary School
-                    <strong>65%</strong>
-                </div>
+                        <td>
+                            2020 – 2021
+                        </td>
 
-            </div>
+                        <td>
+                            75%
+                        </td>
+                    </tr>
 
+                </tbody>
 
-            <div class="education-item">
-
-                <div class="education-header">
-
-                    <div class="education-title">
-                        Secondary School Leaving Certificate (SSLC)
-                    </div>
-
-                    <div class="education-date">
-                        2020 – 2021
-                    </div>
-
-                </div>
-
-                <div class="education-details">
-                    Jay Matriculation Higher Secondary School
-                    <strong>75%</strong>
-                </div>
-
-            </div>
+            </table>
 
         </section>
 
@@ -550,7 +278,7 @@
             </h2>
 
 
-            <!-- PROJECT 1 -->
+            <!-- Project 1 -->
             <div class="project">
 
                 <div class="project-header">
@@ -594,7 +322,7 @@
             </div>
 
 
-            <!-- PROJECT 2 -->
+            <!-- Project 2 -->
             <div class="project">
 
                 <div class="project-header">
@@ -635,7 +363,7 @@
             </div>
 
 
-            <!-- PROJECT 3 -->
+            <!-- Project 3 -->
             <div class="project">
 
                 <div class="project-header">
@@ -672,7 +400,7 @@
             </div>
 
 
-            <!-- PROJECT 4 -->
+            <!-- Project 4 -->
             <div class="project">
 
                 <div class="project-header">
@@ -767,18 +495,6 @@
         </section>
 
     </div>
-
-
-    <script>
-
-        /*
-         * The browser's Print dialog allows you to:
-         * 1. Select "Save as PDF"
-         * 2. Choose A4 paper
-         * 3. Save the resume as a PDF
-         */
-
-    </script>
 
 </body>
 </html>
